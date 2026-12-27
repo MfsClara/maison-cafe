@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maison Café — café artesanal e pâtisserie, projeto conceitual.">
+<title>Favoritos | Maison Café</title>
+<link rel="icon" href="assets/logo/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/animations.css">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('maison-theme'))==='dark'?'dark':'light'}catch(e){}</script>
+</head>
+<body data-title="Favoritos" data-en-title="Favorites">
+<a class="skip" href="#main"><span data-en="Skip to content">Pular para o conteúdo</span></a>
+<!-- Carregamento -->
+<div id="loader" hidden aria-hidden="true"><div class="steam-cup">☕</div><strong>Maison Café</strong><span>L'art du Café</span></div>
+<!-- Menu -->
+<div class="concept"><span data-en="Concept portfolio project · No real sales or bookings">Projeto conceitual de portfólio · Nenhuma venda ou reserva real</span><button id="closeConcept" aria-label="Fechar aviso" data-en-label="Dismiss notice">×</button></div>
+<header class="header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">M</span><span>Maison Café<small>L'ART DU CAFÉ</small></span></a>
+<nav id="nav" aria-label="Menu principal" data-en-label="Main navigation"><a href="index.html"><span data-en="Home">Início</span></a><a href="cardapio.html"><span data-en="Menu">Cardápio</span></a><a href="sobre.html"><span data-en="About">Sobre nós</span></a><a href="galeria.html"><span data-en="Gallery">Galeria</span></a><a href="contato.html"><span data-en="Contact">Contato</span></a><a class="mobile-reserve" href="reservas.html"><span data-en="Book a table">Reservar mesa</span></a></nav>
+<div class="nav-tools">
+<label class="language"><span class="sr-only"><span data-en="Language">Idioma</span></span><select id="language"><option value="pt">PT</option><option value="en">EN</option></select></label>
+<button id="theme" class="icon-btn" aria-label="Alternar tema" data-en-label="Toggle theme" aria-pressed="false">☾</button>
+<a class="icon-btn count" href="favoritos.html" aria-label="Favoritos" data-en-label="Favorites">♡<b id="favCount">0</b></a>
+<button class="icon-btn count" id="openCart" aria-label="Abrir carrinho" data-en-label="Open cart" aria-controls="cart" aria-expanded="false">▱<b id="cartCount">0</b></button>
+<a class="button reserve-nav" href="reservas.html"><span data-en="Book a table">Reservar mesa</span> <span aria-hidden="true">↗</span></a>
+<button class="icon-btn mobile-toggle" id="menuToggle" aria-label="Abrir menu" data-en-label="Open menu" aria-controls="nav" aria-expanded="false">☰</button>
+</div></div></header>
+<main id="main"><section class="hero page-hero"><div class="photo scene scene-4 hero-photo" role="img" aria-label="Ambiente Maison Café" data-en-label="Maison Café interior"></div><div class="hero-shade"></div><div class="container hero-inner"><p class="eyebrow" data-en="Chosen by you">Escolhidos por você</p><h1><span data-en="Your favorite">Seus sabores</span> <em><span data-en="flavors.">favoritos.</span></em></h1><p class="hero-description" data-en="A collection of the little pleasures you love most.">Uma coleção dos pequenos prazeres que você mais gosta.</p></div></section><section class="section "><div class="container"><div class="heading"><p class="eyebrow" data-en="Your personal collection">Sua coleção pessoal</p><h2><span data-en="My">Minha</span> <em><span data-en="selection.">seleção.</span></em></h2></div><div id="favoritesEmpty" class="empty"><span>♡</span><h3 data-en="No favorites yet.">Ainda não há favoritos.</h3><p data-en="Explore the menu and select the heart on any product.">Explore o cardápio e selecione o coração dos produtos.</p><a class="button" href="cardapio.html"><span data-en="Explore menu">Explorar cardápio</span> <span aria-hidden="true">↗</span></a></div><div id="favoritesContent" hidden><div class="catalog-controls"><label><span data-en="Search favorites">Pesquisar favoritos</span><input type="search" id="favSearch"></label><label><span data-en="Sort">Ordenar</span><select id="favSort"><option value="recent" data-en="Recent">Recentes</option><option value="asc" data-en="Lowest price">Menor preço</option><option value="desc" data-en="Highest price">Maior preço</option></select></label><button class="button outline" id="clearFavorites"><span data-en="Clear favorites">Limpar favoritos</span></button></div><div id="favoritesProducts" class="product-grid"></div><div class="favorites-summary"><div><p data-en="Collection value">Valor da coleção</p><strong id="favTotal" class="price"></strong></div><button class="button" id="addAll"><span data-en="Add all to cart">Adicionar todos ao carrinho</span></button></div></div></div></section><section class="section alt"><div class="container"><div class="heading"><p class="eyebrow" data-en="Discover new flavors">Descubra novos sabores</p><h2><span data-en="You may">Talvez você</span> <em><span data-en="also like.">também goste.</span></em></h2></div><div id="recommendations" class="product-grid"></div></div></section></main>
+<!-- Rodapé -->
+<footer class="footer"><div class="container footer-grid">
+<div><a class="brand" href="index.html"><span class="brand-mark">M</span><span>Maison Café<small>L'ART DU CAFÉ</small></span></a><p data-en="Brazilian coffee, French pâtisserie and the pleasure of a pause.">Café brasileiro, pâtisserie francesa e o prazer de uma pausa.</p></div>
+<div><h3><span data-en="Navigation">Navegação</span></h3><a href="index.html"><span data-en="Home">Início</span></a><a href="cardapio.html"><span data-en="Menu">Cardápio</span></a><a href="sobre.html"><span data-en="About">Sobre nós</span></a><a href="galeria.html"><span data-en="Gallery">Galeria</span></a><a href="contato.html"><span data-en="Contact">Contato</span></a></div>
+<div><h3><span data-en="Experience">Experiência</span></h3><a href="reservas.html"><span data-en="Reservations">Reservas</span></a><a href="favoritos.html"><span data-en="Favorites">Favoritos</span></a><a href="contato.html#faq"><span data-en="FAQ">Perguntas frequentes</span></a></div>
+<div><h3><span data-en="Opening hours">Funcionamento</span></h3><p data-en="Mon–Fri · 08:00–20:00">Seg–Sex · 08h — 20h</p><p data-en="Sat · 08:00–22:00">Sáb · 08h — 22h</p><p data-en="Sun · 08:00–18:00">Dom · 08h — 18h</p><p>São Paulo, Brasil</p></div>
+</div><div class="container footer-bottom"><span>© <span id="year">2026</span> Maison Café</span><span data-en="Clara Fonseca portfolio · Fictional project, no real payments, orders or reservations.">Portfólio de Clara Fonseca · Projeto fictício, sem pagamentos, pedidos ou reservas reais.</span></div></footer>
+<!-- Parte do carrinho -->
+<dialog id="cart" class="cart-drawer" aria-labelledby="cartTitle"><div class="drawer-head"><h2 id="cartTitle"><span data-en="Your cart">Seu carrinho</span></h2><button class="icon-btn" data-close="cart" aria-label="Fechar carrinho" data-en-label="Close cart">×</button></div><div id="cartItems" class="cart-items"></div><div id="cartFoot" class="cart-foot"><div class="total"><span><span data-en="Subtotal">Subtotal</span></span><strong id="cartTotal">R$ 0,00</strong></div><button class="button full" id="checkout"><span data-en="Simulate order">Simular pedido</span></button><button class="text-button" id="clearCart"><span data-en="Clear cart">Limpar carrinho</span></button><p class="muted" data-en="No payment will be processed.">Nenhum pagamento será realizado.</p></div></dialog>
+<!-- Detalhes do produto -->
+<dialog id="productDialog" class="product-dialog" aria-label="Detalhes do produto" data-en-label="Product details"><button class="dialog-close icon-btn" data-close="productDialog" aria-label="Fechar" data-en-label="Close">×</button><div id="productDetail"></div></dialog>
+<dialog id="messageDialog" class="message-dialog" aria-label="Confirmação" data-en-label="Confirmation"><button class="dialog-close icon-btn" data-close="messageDialog" aria-label="Fechar" data-en-label="Close">×</button><div id="messageContent"></div><button class="button" data-close="messageDialog"><span data-en="Continue">Continuar</span></button></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<button id="backTop" class="back-top" aria-label="Voltar ao topo" data-en-label="Back to top" hidden>↑</button>
+<!-- Scripts -->
+<script src="js/products.js" defer></script><script src="js/main.js" defer></script><script src="js/translations.js" defer></script><script src="js/cart.js" defer></script><script src="js/favorites.js" defer></script><script src="js/gallery.js" defer></script><script src="js/contact.js" defer></script><script src="js/reservations.js" defer></script>
+</body></html>

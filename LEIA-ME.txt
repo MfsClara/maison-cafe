@@ -1,0 +1,19 @@
+MAISON CAFÉ | Projeto conceitual de portfólio
+
+Para abrir:
+1. Extraia o ZIP inteiro.
+2. Abra index.html no Chrome. Para desenvolvimento, abra a pasta no VS Code.
+3. Se desejar, execute um servidor local na pasta do projeto (python3 -m http.server 8000)
+   e acesse http://localhost:8000.
+
+São sete páginas HTML, três folhas CSS e scripts separados.
+As imagens são ilustrativas. O cardápio, os preços, a história e os horários são fictícios.
+O pedido, a reserva e o contato são apenas simulações; nenhum dado é enviado.
+Tema, idioma, favoritos e carrinho são guardados no navegador. A persistência pode variar
+quando se abre diretamente um arquivo HTML, por isso é recomendável o servidor local.
+
+Imagens: fotografias ilustrativas geradas para este projeto, com 39 imagens individuais
+e uma fotografia de abertura. Foram usadas fontes externas com alternativas locais.
+A versão ZIP reorganiza os códigos para manter todos os arquivos compatíveis entre si.
+Foram verificados a sintaxe dos scripts, os links locais, os produtos e a lógica básica
+do carrinho. A validação visual e interativa completa no navegador ainda está pendente.
